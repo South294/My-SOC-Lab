@@ -1,0 +1,50 @@
+---
+
+_meta:
+  type: "internalusers"
+  config_version: 2
+
+admin:
+  hash: "<REPLACE_WITH_BCRYPT_HASH_FOR_LAB_ADMIN>"
+  reserved: true
+  backend_roles:
+  - "admin"
+  description: "Lab admin user (lab only)"
+
+kibanaserver:
+  hash: "<REPLACE_WITH_BCRYPT_HASH_FOR_KIBANASERVER>"
+  reserved: true
+  description: "Lab kibanaserver user (lab only)"
+
+kibanaro:
+  hash: "<REPLACE_WITH_BCRYPT_HASH_FOR_KIBANARO>"
+  reserved: false
+  backend_roles:
+  - "kibanauser"
+  - "readall"
+  attributes:
+    attribute1: "value1"
+    attribute2: "value2"
+    attribute3: "value3"
+  description: "Lab kibanaro user (lab only)"
+
+logstash:
+  hash: "<REPLACE_WITH_BCRYPT_HASH_FOR_LOGSTASH>"
+  reserved: false
+  backend_roles:
+  - "logstash"
+  description: "Lab logstash user (lab only)"
+
+readall:
+  hash: "<REPLACE_WITH_BCRYPT_HASH_FOR_READALL>"
+  reserved: false
+  backend_roles:
+  - "readall"
+  description: "Lab readall user (lab only)"
+
+snapshotrestore:
+  hash: "<REPLACE_WITH_BCRYPT_HASH_FOR_SNAPSHOTRESTORE>"
+  reserved: false
+  backend_roles:
+  - "snapshotrestore"
+  description: "Lab snapshotrestore user (lab only)"
